@@ -1,7 +1,5 @@
 {
-  "extends": "@gameroman/config/tsconfig/isolated",
-  "compilerOptions": {
-    "types": ["node"]
-  },
+  "extends": "@gameroman/config/ts/isolated",
+  "compilerOptions": { "types": ["node"] },
   "include": ["src", "tests"]
 }
